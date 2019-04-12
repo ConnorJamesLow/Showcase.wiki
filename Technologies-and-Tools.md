@@ -52,7 +52,7 @@ app.get('/api/resource', resourceController.searchResources);
 ```
 The documentation for my Express API is available on [Swagger](https://app.swaggerhub.com/apis-docs/ConnorJamesLow/Proverb/).
 
-[*Top*](#Technologies-and-Tools)  
+[*Top*](#)  
 
 ### Mongo Database
 In order to improve consistency of data structures, *Proverb* utilizes **Mongoose.js**. This adds some abstractions and utilities for accessing and modifying data. Schemas are used to define the strucutre of documents within a collection. Here is an example schema, used for the resource collection:
@@ -82,9 +82,9 @@ const resource = new mongoose.Schema({
 });
 ```
 
-[*Top*](#Technologies-and-Tools)  
+[*Top*](#)  
 
 ### React
 *Proverb* has an attractive and practical design, thanks to the Material-UI library, which was created for the React library.  
 
-[*Top*](#Technologies-and-Tools)  
+[*Top*](#)  

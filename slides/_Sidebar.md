@@ -1,6 +1,7 @@
  - [Home](/ConnorJamesLow/Showcase/wiki)  
  - [Features](Features)  
  - [Technologies and Tools](Technologies-and-Tools)  
+ - [Design Patterns](Patterns)  
  - [Other Content by Connor Low](Other-Content)  
  - **Slides**  
    - [Title](Title)
