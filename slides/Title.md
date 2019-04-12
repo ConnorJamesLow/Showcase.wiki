@@ -1,1 +1,1 @@
-![Title](img/Slide1.PNG)
+![Title](slides/img/Slide1.PNG)
