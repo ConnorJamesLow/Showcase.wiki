@@ -1,0 +1,7 @@
+![Design 1](img/Slide2.png)
+![Design 2](img/Slide3.png)
+![Design 3](img/Slide4.png)
+![Design 4](img/Slide5.png)
+![Design 5](img/Slide6.png)
+![Design 6](img/Slide7.png)
+![Design 7](img/Slide8.png)
