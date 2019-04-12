@@ -22,3 +22,10 @@ No resource in the counseling process is independent. *Proverb* allows the user 
 *Demonstration of the responsive layout.* 
 
 [*Top*](#Features)  
+
+### Simple Workflow 
+*Proverb* makes resource management easy. Each resource group managed by the app is listed in the **App Navigation**. When one of these resources is selected (e.g. Users), the primary controls and data for that resource is loaded into the **Primary Content** section. From here, additional forms, lists, reports, and other secondary content related to the primary content may be loaded into the **Secondary Content** section. Each section has its own scrollable area so each may be managed independently. This way, the user can manage multiple resources at once without having to open multiple windows for reference.    
+![Layout](img/layout.png)
+
+*The basic application layout.*  
+[*Top of Features*](#Features)  
