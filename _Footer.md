@@ -1,1 +1,1 @@
-[LinkedIn](https://www.linkedin.com/in/connorjameslow/)
+Copyright © 2019 Connor Low
