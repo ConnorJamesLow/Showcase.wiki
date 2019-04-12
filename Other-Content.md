@@ -1,0 +1,4 @@
+### Grand Canyon University Innovative Computing Club
+I was the President of the Innovative Computing Club on the Grand Canyon University campus from December, 2018 through the end of the Semester in April, 2019. Since the club offered content for a mixture of Computer Programming, Computer Science, and Information Technologies programs, I was one of the few officers within the Computer Programming degree.  
+
+To provide content relevant to other students in my major, I developed a tutorial for deploying Node.JS applications to Heroku. It includes some of the same technologies utilized in my Capstone project. [Click here to check it out](https://github.com/ConnorJamesLow/icc-heroku)!
