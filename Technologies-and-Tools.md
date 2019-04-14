@@ -85,6 +85,71 @@ const resource = new mongoose.Schema({
 [*Top*](#)  
 
 ### React
-*Proverb* has an attractive and practical design, thanks to the Material-UI library, which was created for the React library.  
+*Proverb* has an appealing and practical design thanks to the Material-UI library for React. I used Material-UI to build versitle components that can be reused throughout *Proverb*. These provide a consistent design, reduce code size, and eliminate redundant work. For example, **FormContent** is used everywhere the application has forms:
+```jsx
+export default class FormContent extends Component {
+  static propTypes = {
+    schema: PropTypes.arrayOf(PropTypes.shape({})).isRequired, // defines the inputs
+    onSubmit: PropTypes.func.isRequired, // submission handler
+    initialData: PropTypes.shape({}).isRequired, // the initial values loaded into the form
+    disabled: PropTypes.bool // global form field disable
+  }
+
+  static defaultProps = {
+    disabled: true
+  }
+
+  constructor(props) {
+    super(props);
+    const { initialData } = this.props;
+    this.state = initialData;
+    this.handleChange = this.handleChange.bind(this);
+  }
+
+  componentDidMount() { }
+
+  /**
+   * Generate the form fields using the schema prop.
+   */
+  getInputs() {
+    const { schema } = this.props;
+    return Util.generateInputs(schema, this.handleChange, this.state);
+  }
+
+  /**
+   * Updates the state form referencing the onChange event.
+   *
+   * @param {Event} event The change event from the form element.
+   */
+  handleChange(event) {
+    const { name, value } = event.target;
+    // dynamically link all inputs through dictionary reference using the element's name.
+    // this will update the displayed value on the DOM.
+    this.setState({
+      [name]: value
+    });
+  }
+
+  render() {
+    const { onSubmit, disabled } = this.props;
+    return (
+      <Grid container alignContent="center" justify="center">
+        <Grid item xs={11} container spacing={8}>
+          {this.getInputs()}
+          <Grid item xs={12}>
+            <Button
+              classes={styles.Button}
+              onClick={() => onSubmit(this.state)}
+              disabled={disabled}
+            >
+              Submit
+            </Button>
+          </Grid>
+        </Grid>
+      </Grid>
+    );
+  }
+}
+```
 
 [*Top*](#)  
