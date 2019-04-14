@@ -46,7 +46,8 @@ app.get('/api/resource', resourceController.searchResources);
       }
     };
 
-    // The DAO will execute the query and pass the data to the callback functions defined in the Controller.
+    // The DAO will execute the query and pass the data to the 
+    // callback functions defined in the Controller.
     return this.db.findById(this.model, id, handler);
   }
 ```
@@ -151,5 +152,8 @@ export default class FormContent extends Component {
   }
 }
 ```
+
+I used a number of tools when developing the React application. For debugging and experimentation, I used the React Developer Tools for Chrome.
+![Developer Tools](img/developer-tools.gif)
 
 [*Top*](#)  
