@@ -65,4 +65,9 @@ class DTO {
 [*Top*](#)  
 
 ### DAO
+I used a DAO to encapsulate my persistence logic and technologies. This allowed me to create a simplified API to work with the rest of my Express application. The following sub-section of the prior server architecture diagram demonstrates how the mongoose library was entirely implemented in the DAO, including document schemas:  
+
+![DAO architecture](img/dao-architecture.png)
+*DAO structure*
+  
 [*Top*](#)  
