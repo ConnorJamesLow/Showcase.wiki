@@ -7,6 +7,61 @@ The RESTful Express app that makes up the backend for *Proverb* closely follows 
 [*Top*](#)  
 
 ### DTO 
+To provide predictable responses from the REST Api, *Proverb* uses DTO objects generated from a custom builder class. Here is a simplified version:
+```js
+class DTO {
+  constructor() {
+    this.status = settings.response.DEFAULT.code;
+    this.message = settings.response.DEFAULT.message;
+    this.data = [];
+  }
+
+  /**
+   * Set the response status code.
+   * @param {number} status The response status code.
+   */
+  setStatus(status) {
+    this.status = status;
+  }
+
+  /**
+   * Set the response message.
+   * @param {string} message The response message.
+   */
+  setMessage(message) {
+    this.message = message;
+  }
+
+  /**
+   * Append an item to the response data array.
+   * @param {*} data An item to add to the response data.
+   */
+  addToDataArray(data) {
+    this.data.push(data);
+  }
+
+  /**
+   * Get the resulting response DTO and reset the builder state to defaults.
+   * @returns The DTO.
+   */
+  build() {
+    // create the response
+    const response = {
+      status: this.status,
+      message: this.message,
+      data: this.data
+    };
+    // reset defaults.
+    this.status = settings.response.DEFAULT.code;
+    this.message = settings.response.DEFAULT.message;
+    this.data = [];
+    this._isSingleValue = false;
+    // return response
+    return response;
+  }
+}
+```  
+
 [*Top*](#)  
 
 ### DAO

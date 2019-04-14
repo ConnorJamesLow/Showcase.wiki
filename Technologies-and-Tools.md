@@ -119,7 +119,6 @@ export default class FormContent extends Component {
 
   /**
    * Updates the state form referencing the onChange event.
-   *
    * @param {Event} event The change event from the form element.
    */
   handleChange(event) {
