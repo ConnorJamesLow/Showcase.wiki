@@ -92,7 +92,7 @@ export default class FormContent extends Component {
   static propTypes = {
     schema: PropTypes.arrayOf(PropTypes.shape({})).isRequired, // defines the inputs
     onSubmit: PropTypes.func.isRequired, // submission handler
-    initialData: PropTypes.shape({}).isRequired, // the initial values loaded into the form
+    initialData: PropTypes.shape({}).isRequired, // the initial input values
     disabled: PropTypes.bool // global form field disable
   }
 
@@ -153,7 +153,9 @@ export default class FormContent extends Component {
 }
 ```
 
-I used a number of tools when developing the React application. For debugging and experimentation, I used the React Developer Tools for Chrome.
+I used a number of tools when developing the React application. For debugging and experimentation, I used the React Developer Tools for Chrome, which provides an interface for manual prop and state manipulation. I used Webpack dev-server to automate re-building of components during development, boosting productivity. Finally, I used a modified ES Lint rule set extended from Air BnB to enforce common syntax.
+
 ![Developer Tools](img/developer-tools.gif)
+*React Developer Tools*
 
 [*Top*](#)  
