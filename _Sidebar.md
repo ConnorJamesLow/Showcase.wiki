@@ -3,4 +3,4 @@
  - [Technologies and Tools](Technologies-and-Tools)  
  - [Design Patterns](Design-Patterns)  
  - [Other Content by Connor Low](Other-Content)  
- - [Slides](Title)
+ - [Slides](Slides)
