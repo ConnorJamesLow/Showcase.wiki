@@ -1,3 +1,5 @@
+### Screencast
+Watch a screencast of the application here: [screen cast](https://www.loom.com/share/8adb84e3332e4321aa8a48ef60e40e71).
 
 ### Primary Resource Navigation
 *Proverb* provides a simple navigation interface for selecting a primary resource for management so counselors can focus on every noun in the counseling process.
