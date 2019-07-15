@@ -1,4 +1,5 @@
  - [Home](/ConnorJamesLow/Showcase/wiki)  
+ - [Design Phase](Design-Phase)
  - [Features](Features)  
  - [Technologies and Tools](Technologies-and-Tools)  
  - [Design Patterns](Design-Patterns)  

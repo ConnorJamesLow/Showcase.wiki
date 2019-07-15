@@ -9,7 +9,7 @@ The counseling process involves a considerable amount of paperwork and resource 
 
 ### Contents
  - Home
- - [Design](Design)
+ - [Design Phase](Design-Phase)
  - [Features](Features)
  - [Technologies and Tools](Technologies-and-Tools)
  - [Design Patterns](Design-Patterns)  
